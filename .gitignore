@@ -1,0 +1,8 @@
+.build/
+.DS_Store
+.swiftpm/
+Package.resolved
+.clang-cache/
+.swiftpm-cache/
+.tmp-home/
+.build-scratch/
